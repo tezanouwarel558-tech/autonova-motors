@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoNova Motors - Vente de voitures en France</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #c40000;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+section {
+    padding: 40px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+button {
+    background: #c40000;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>AutoNova Motors</h1>
+<p>Des voitures fiables à prix accessible</p>
+</header>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#vehicules">Véhicules</a>
+<a href="#tarifs">Tarifs</a>
+<a href="#contact">Contact</a>
+<a href="#apropos">À propos</a>
+</nav>
+
+<section id="accueil">
+<h2>Bienvenue chez AutoNova Motors</h2>
+<p>Spécialiste en vente de véhicules d'occasion fiables en provenance de France et des États-Unis. 
+Nous proposons des voitures économiques, SUV et utilitaires à des prix compétitifs.</p>
+</section>
+
+<section id="vehicules">
+<h2>Nos Véhicules</h2>
+
+<div class="card">
+<h3>Toyota Corolla</h3>
+<p>Économique et fiable – À partir de 5 500 €</p>
+<button>Demander un devis</button>
+</div>
+
+<div class="card">
+<h3>Renault Clio</h3>
+<p>Idéale pour la ville – À partir de 4 500 €</p>
+<button>Demander un devis</button>
+</div>
+
+<div class="card">
+<h3>Honda Civic</h3>
+<p>Confort et performance – À partir de 5 000 €</p>
+<button>Demander un devis</button>
+</div>
+
+<div class="card">
+<h3>Toyota RAV4</h3>
+<p>SUV familial – À partir de 8 000 €</p>
+<button>Demander un devis</button>
+</div>
+
+<div class="card">
+<h3>Ford Transit Connect</h3>
+<p>Utilitaire professionnel – À partir de 6 500 €</p>
+<button>Demander un devis</button>
+</div>
+
+</section>
+
+<section id="tarifs">
+<h2>Nos Tarifs</h2>
+<p>Les prix varient selon l'année, le kilométrage et l'état du véhicule.</p>
+<ul>
+<li>Paiement comptant</li>
+<li>Paiement échelonné possible</li>
+<li>Importation sur commande</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>📍 Adresse : 15 Rue de l’Industrie, 69003 Lyon, France</p>
+<p>📞 Téléphone : +33 7 00 00 00 00</p>
+<p>📧 Email : contact@autonovamotors.fr</p>
+</section>
+
+<section id="apropos">
+<h2>À propos</h2>
+<p>AutoNova Motors est une entreprise spécialisée dans la vente de véhicules d'occasion fiables et abordables. 
+Nous accompagnons nos clients de la sélection du véhicule jusqu’à la livraison finale.</p>
+</section>
+
+<footer>
+<p>© 2026 AutoNova Motors - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
